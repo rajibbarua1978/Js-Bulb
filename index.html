@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript</title>
+</head>
+<body>
+
+    <img src="./assets/images/bulbOff.webp" alt="">
+    
+   <button class="onBtn">Bulb On</button>
+   <button class="offBtn">Bulb Off</button>
+  
+    <script>
+       let onBtn = document.querySelector('.onBtn')
+       let bulb = document.querySelector('img')
+       function lightOn(){
+         bulb.src ="./assets/images/bulbOn.webp"
+       }
+       onBtn.addEventListener('click',lightOn)
+       
+       let offBtn = document.querySelector('.offBtn')
+       offBtn.addEventListener('click', function(){
+         bulb.src ="./assets/images/bulbOff.webp"
+       })
+
+
+       bulb.addEventListener('dblclick', function(){
+         console.log(bulb.src)
+         if(bulb.src == "file:///E:/Javascript/assets/images/bulbOn.webp"){
+             bulb.src ="./assets/images/bulbOff.webp"
+         }
+         else{
+             bulb.src ="./assets/images/bulbOn.webp"
+         }
+       })
+       
+      
+    </script>
+</body>
+</html>
